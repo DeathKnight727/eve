@@ -1,0 +1,6 @@
+app_env: development
+log_level: INFO
+avatar_model_path: assets/avatars/default.vrm
+voice_model_id: en_us_male_voice
+image_gen_model: stable-diffusion-v1-5
+stream_quality: 1080p

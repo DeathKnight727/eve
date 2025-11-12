@@ -1,0 +1,118 @@
+# ===============================
+# 🧠 EVE — AI VTuber Project
+# ===============================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Logs & Runtime Data ---
+*.log
+logs/
+data/logs/
+*.pid
+*.seed
+*.out
+
+# --- Cache ---
+.cache/
+*.bak
+*.tmp
+*.swp
+*.swo
+*.orig
+*.DS_Store
+
+# --- Build / Distribution ---
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- Configuration & Secrets ---
+.env
+config/api_keys.json
+config/*.secret
+config/*.key
+config/*.pem
+config/*.p12
+
+# --- Datasets / Models / Backups ---
+data/training/
+data/backups/
+data/datasets/
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.bin
+*.onnx
+*.safetensors
+
+# --- AI Outputs ---
+assets/images/generated/
+assets/audio/generated/
+assets/videos/rendered/
+assets/avatars/tmp/
+
+# --- IDE / Editor Files ---
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# --- OS / Misc ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Docker ---
+docker-compose.override.yml
+*.dockerfile
+.dockerignore
+
+# --- Testing / Reports ---
+coverage/
+htmlcov/
+.pytest_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.prof
+
+# --- Node / Web (if frontend exists) ---
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+*.lock
+
+# --- Temporary Script Artifacts ---
+tools/tmp/
+tools/scripts/__pycache__/
+
+# --- Documentation Build ---
+docs/_build/
+docs/.cache/
+site/
+
+# --- Backup Files ---
+*~
+*.bak
+*.old
+*.backup

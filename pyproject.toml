@@ -1,0 +1,108 @@
+[project]
+name = "eve"
+version = "0.1.0"
+description = "EVE (Enhanced Virtual Entity) — AI VTuber integrating LLM, TTS/STT, and Image/Animation Generation for real-time interactive virtual characters."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "EVE Project Team", email = "team@eveproject.org" }
+]
+keywords = ["AI", "VTuber", "LLM", "TTS", "STT", "Live2D", "StableDiffusion"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+# Minimal Python version
+requires-python = ">=3.11,<4.0"
+
+# Optional URLs
+[project.urls]
+Homepage = "https://github.com/DeathKnight727/eve"
+Repository = "https://github.com/DeathKnight727/eve.git"
+Documentation = "docs/README.md"
+
+# Dependencies (main)
+dependencies = [
+    # === 🧠 CORE AI & LLM ===
+    "openai>=2.7.2",
+    "transformers>=4.57.1",
+    "torch>=2.9.0",
+    "sentencepiece>=0.2.1",
+
+    # === 🗣️ TTS & STT ===
+    "TTS>=0.22.0",
+    "soundfile>=0.13.1",
+    "pydub>=0.25.1",
+    "SpeechRecognition>=3.14.3",
+    "whisper-timestamped>=1.15.9",
+    "ffmpeg-python>=0.2.0",
+
+    # === 🎨 Image / Animation Generation ===
+    "diffusers>=0.35.2",
+    "accelerate>=1.11.0",
+    "safetensors>=0.6.2",
+    "opencv-python>=4.12.0.88",
+    "Pillow>=12.0.0",
+
+    # === 🌐 Backend & API Server ===
+    "fastapi>=0.121.0",
+    "uvicorn[standard]>=0.38.0",
+    "python-multipart>=0.0.20",
+    "websockets>=15.0.1",
+    "httpx>=0.28.1",
+    "requests>=2.32.5",
+
+    # === 🧩 Utilities & Config ===
+    "pyyaml>=6.0.3",
+    "pydantic>=2.12.4",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "loguru>=0.7.3",
+    "tqdm>=4.67.1",
+
+    # === 💬 Integrations (OBS, Twitch, Discord, dll.) ===
+    "obs-websocket-py>=1.0",
+    "twitchAPI>=4.5.0",
+    "discord.py>=2.6.4",
+
+    # === 🧪 Testing & Development ===
+    "pytest>=9.0.0",
+    "pytest-asyncio>=1.3.0",
+    "black>=25.11.0",
+    "flake8>=7.3.0",
+    "isort>=7.0.0",
+
+    # === ⚙️ Optional (Data Science / Training) ===
+    "scikit-learn>=1.7.2",
+    "matplotlib>=3.10.7",
+    "datasets>=4.4.1",
+
+    # === 📦 Packaging & Deployment ===
+    "python-dotenv>=1.2.1",
+    "docker>=7.1.0"
+]
+
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+# Optional extras
+[project.optional-dependencies]
+dev = [
+    "ipython>=8.15.0",
+    "jupyter>=1.0.0"
+]
+docs = [
+    "mkdocs>=1.6.0",
+    "mkdocs-material>=9.1.10"
+]
+gpu = [
+    "torch>=2.9.0",  # Ensure CUDA support if needed
+    "accelerate>=1.11.0"
+]

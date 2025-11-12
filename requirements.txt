@@ -1,0 +1,82 @@
+# === 🧠 CORE AI & LLM ===
+openai>=2.7.2
+transformers>=4.57.1
+torch>=2.9.0
+sentencepiece>=0.2.1
+
+# === 🗣️ TTS & STT (Text-to-Speech / Speech-to-Text) ===
+TTS>=0.22.0
+soundfile>=0.13.1
+pydub>=0.25.1
+SpeechRecognition>=3.14.3
+whisper-timestamped>=1.15.9
+ffmpeg-python>=0.2.0
+
+# === 🎨 Image / Animation Generation ===
+diffusers>=0.35.2
+accelerate>=1.11.0
+safetensors>=0.6.2
+opencv-python>=4.12.0.88
+Pillow>=12.0.0
+
+# === 🌐 Backend & API Server ===
+fastapi>=0.121.0
+uvicorn[standard]>=0.38.0
+python-multipart>=0.0.20
+websockets>=15.0.1
+httpx>=0.28.1
+requests>=2.32.5
+
+# === 🧩 Utilities & Config ===
+pyyaml>=6.0.3
+pydantic>=2.12.4
+numpy>=2.3.4
+pandas>=2.3.3
+loguru>=0.7.3
+tqdm>=4.67.1
+
+# === 💬 Integrations (OBS, Twitch, Discord, dll.) ===
+obs-websocket-py>=1.0
+twitchAPI>=4.5.0
+discord.py>=2.6.4
+
+# === 🧪 Testing & Development ===
+pytest>=9.0.0
+pytest-asyncio>=1.3.0
+black>=25.11.0
+flake8>=7.3.0
+isort>=7.0.0
+
+# === ⚙️ Optional (Data Science / Training) ===
+scikit-learn>=1.7.2
+matplotlib>=3.10.7
+datasets>=4.4.1
+
+# === 📦 Packaging & Deployment ===
+python-dotenv>=1.2.1
+docker>=7.1.0
+
+# === 🧠 CORE AI & LLM (Optional Add-ons) ===
+sentence_transformers>=2.2.2      # Untuk embedding & semantic search
+peft>=0.5.0                        # Parameter-Efficient Fine-Tuning (LoRA, adapters)
+accelerate>=1.15.0                 # Training & inference optimizations (jika pakai GPU)
+
+# === 🗣️ TTS & STT ===
+torchaudio>=2.3.0                  # Audio processing tambahan
+pyworld>=0.3.2                      # Voice synthesis support
+webrtcvad>=2.0.10                   # Voice activity detection
+
+# === 🎨 Image / Animation Generation ===
+mediapipe>=0.10.13                  # Pose/hand detection untuk avatar animasi
+imageio>=2.31.1                     # Manipulasi video & GIF
+moviepy>=2.0.0                      # Editing video dan animasi
+
+# === 🌐 Backend & API Server ===
+starlette>=0.28.1                   # FastAPI dependency (lebih jelas versi)
+
+# === 💬 Integrations (Optional) ===
+websocket-client>=1.6.0             # Integrasi WebSocket lain
+
+# === Optional Utilities ===
+python-multipart>=0.0.6             # Handling file uploads tambahan
+rich>=14.6.0                        # Output console lebih cantik / debug
